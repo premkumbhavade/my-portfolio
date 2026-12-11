@@ -309,3 +309,47 @@ footer {
         scroll-margin-top: 20px;
     }
 }
+
+.name-logo {
+    width: 65px;
+    height: 65px;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background: linear-gradient(145deg, #fffdf8, #eddfc9);
+
+    border-radius: 50%;
+    border: 2px solid #b99665;
+    outline: 1px solid #b99665;
+    outline-offset: 3px;
+
+    font-family: Georgia, serif;
+    text-decoration: none;
+
+    box-shadow: 0 3px 10px rgba(149, 97, 60, 0.12);
+    transition: 0.3s ease;
+}
+
+.letter-p {
+    position: absolute;
+    left: 12px;
+    top: 7px;
+    font-size: 36px;
+    color: #95613c;
+}
+
+.letter-k {
+    position: absolute;
+    left: 29px;
+    top: 17px;
+    font-size: 32px;
+    color: #9f7134;
+}
+
+.name-logo:hover {
+    transform: scale(1.05);
+    background: #efedea;
+    box-shadow: 0 4px 12px rgba(237, 234, 231, 0.2);
+}
